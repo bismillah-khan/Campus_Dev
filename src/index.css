@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root,
+  [data-theme="dark"] {
+    --campus-bg: 4 8 22;
+    --campus-panel: 255 255 255 / 0.08;
+    --campus-border: 255 255 255 / 0.22;
+    --campus-text: 230 237 247;
+    --campus-muted: 159 176 197;
+    --campus-accent: 73 226 255;
+    --campus-success: 57 217 164;
+    --campus-warning: 255 182 72;
+    --campus-danger: 255 107 138;
+    --campus-grad: radial-gradient(circle at top, #0d1a33 0%, #040816 55%, #03050f 100%);
+  }
+
+  [data-theme="light"] {
+    --campus-bg: 243 248 255;
+    --campus-panel: 255 255 255 / 0.72;
+    --campus-border: 150 174 210 / 0.35;
+    --campus-text: 13 30 56;
+    --campus-muted: 80 103 134;
+    --campus-accent: 0 164 202;
+    --campus-success: 0 161 112;
+    --campus-warning: 202 123 0;
+    --campus-danger: 200 60 95;
+    --campus-grad: radial-gradient(circle at top, #e9f4ff 0%, #f3f8ff 58%, #ddeafb 100%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-campus-border;
+  }
+
+  body {
+    @apply m-0 bg-campus-bg font-sans text-campus-text antialiased;
+  }
+}
